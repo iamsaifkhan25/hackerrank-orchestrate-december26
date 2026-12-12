@@ -1,0 +1,2 @@
+# No third-party Python packages: the solution uses only the standard library (Python 3.11+).
+# System tools: ffmpeg and ffprobe on PATH (frame extraction for video creatives).

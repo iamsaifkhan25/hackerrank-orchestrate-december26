@@ -1,0 +1,6 @@
+{
+  "_source": "OpenAI standard (non-batch) API rates per 1M tokens, from developers.openai.com/api/docs/pricing and the GPT-5.4 mini model page, checked 2026-12-12. Update here if rates change.",
+  "gpt-5.4-mini": {"input": 0.75, "cached_input": 0.075, "output": 4.50},
+  "gpt-5.4-nano": {"input": 0.20, "cached_input": 0.02, "output": 1.25},
+  "gpt-5.5": {"input": 5.00, "cached_input": 0.50, "output": 30.00}
+}
